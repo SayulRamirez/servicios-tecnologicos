@@ -49,11 +49,9 @@
 </head>
 
 <body style="background-color: #191919;">
-    <button type="button" id="btnContact" class="btn bg-transparent rounded-circle p-0 position-fixed" style="bottom: 10px !important; right: 10px;">
+    <a class="btn bg-transparent rounded-circle p-0 position-fixed" style="bottom: 10px !important; right: 10px; z-index: 10;" href="https://wa.me/524771559570?text=Hola%2C%20me%20podr%C3%ADas%20dar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20servicios">
         <img src="assets/img/whatsapp.png" alt="Icono de whatsapp" width="50px" height="auto">
-        <span class="position-absolute translate-middle badge border border-light rounded-circle bg-danger p-2" style="left: 80%; top: 5px;"><span class="visually-hidden">unread messages</span></span>
-        <a id="whats" href="https://wa.me/524771559570?text=Hola%2C%20me%20podr%C3%ADas%20dar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20servicios" class="d-none"></a>
-    </button>
+    </a>
     <header class="container-xl d-flex gap-4 align-items-center justify-content-center flex-wrap-reverse p-4">
         <img class="icon-img" src="assets/img/header.png" alt="Icono de un servicio tecnológico">
         <h1 class="d-flex flex-wrap gap-3 justify-content-center">Servicios<span>Tecnológicos</span></h1>
@@ -108,13 +106,6 @@
             </div>
         </section>
     </main>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            document.getElementById('btnContact').addEventListener('click', () => {
-                document.getElementById('whats').click();
-            });
-        });
-    </script>
 </body>
 
 </html>
