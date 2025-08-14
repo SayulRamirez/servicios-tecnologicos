@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios Tecnológicos</title>
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        h1, h2, h5, p {
+            color: #D9D9D9 !important;
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        h2 {
+            font-weight: 600;
+        }
+
+        h5 {
+            font-weight: 500;
+        }
+
+        h1 {
+            font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 300;
+            font-style: normal;
+        }
+
+        h1 span {
+            font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
+        }
+
+        .icon-img {
+            height: 100px;
+            width: auto;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body style="background-color: #191919;">
+    <button type="button" id="btnContact" class="btn bg-transparent rounded-circle p-0 position-fixed" style="bottom: 10px !important; right: 10px;">
+        <img src="assets/img/whatsapp.png" alt="Icono de whatsapp" width="50px" height="auto">
+        <span class="position-absolute translate-middle badge border border-light rounded-circle bg-danger p-2" style="left: 80%; top: 5px;"><span class="visually-hidden">unread messages</span></span>
+        <a id="whats" href="https://wa.me/524771559570?text=Hola%2C%20me%20podr%C3%ADas%20dar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20servicios" class="d-none"></a>
+    </button>
+    <header class="container-xl d-flex gap-4 align-items-center justify-content-center flex-wrap-reverse p-4">
+        <img class="icon-img" src="assets/img/header.png" alt="Icono de un servicio tecnológico">
+        <h1 class="d-flex flex-wrap gap-3 justify-content-center">Servicios<span>Tecnológicos</span></h1>
+    </header>
+    <main class="container">
+        <section class="container-sm p-3">
+            <h2 class="text-center mb-3">¡Soluciones tecnológicas a tu alcance!</h2>
+            <p class="text-center">¿Necesitas crear una página web profesional? ¿Te gustaría automatizar procesos
+                repetitivos o aprender a programar?</p>
+            <p class="text-center">Estoy especializado en Java y conocimientos avanzados en PHP, JavaScript, SQL, HTML y
+                CSS.</p>
+        </section>
+        <section class="container-sm py-3">
+            <div class="card mb-3 ms-auto bg-transparent" style="max-width: 540px;">
+                <div class="row g-0 flex-sm-row-reverse">
+                    <div class="col-sm-4">
+                        <img src="assets/img/responsive.png" class="img-fluid rounded-start icono" alt="Icono de desarrollo de web responsivo">
+                    </div>
+                    <div class="col-sm-8">
+                        <div class="card-body">
+                            <h5 class="card-title">Desarrollo y diseño de páginas web</h5>
+                            <p class="card-text">Soluciones modernas, funcionales y adaptadas a tus necesidades.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-3 bg-transparent" style="max-width: 540px;">
+                <div class="row g-0">
+                    <div class="col-sm-4">
+                        <img src="assets/img/tutoring.png" class="img-fluid rounded-start icono" alt="Icono de tutorías personalizadas">
+                    </div>
+                    <div class="col-sm-8">
+                        <div class="card-body">
+                            <h5 class="card-title">Tutorias personalizadas</h5>
+                            <p class="card-text">Aprende lenguajes de programación como Java, PHP, SQL y más, desde lo básicco hasta temas avanzados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-3 ms-auto bg-transparent" style="max-width: 540px;">
+                <div class="row g-0 flex-sm-row-reverse">
+                    <div class="col-sm-4 col-md-4">
+                        <img src="assets/img/customized.png" class="img-fluid rounded-start icono" alt="Icono de programas personalizados">
+                    </div>
+                    <div class="col-sm-8">
+                        <div class="card-body">
+                            <h5 class="card-title">Programas personalizados</h5>
+                            <p class="card-text">Aplicaciones para optimizar tareas repetitivas, como llenado de documentos o automatización de procesos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('btnContact').addEventListener('click', () => {
+                document.getElementById('whats').click();
+            });
+        });
+    </script>
+</body>
+
+</html>
